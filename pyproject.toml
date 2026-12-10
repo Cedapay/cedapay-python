@@ -1,0 +1,7 @@
+[project]
+name = "cedapay"
+version = "0.1.0"
+description = "Official Cedapay Python SDK"
+requires-python = ">=3.8"
+dependencies = ["requests>=2"]
+urls = { Homepage = "https://cedapay.com/developers" }
